@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+*.tmp
+*.zip
+artifacts/
+TestResults/
+PROJECT_STATE.md
+LAUNCH_KIT/
+.DS_Store
+Thumbs.db

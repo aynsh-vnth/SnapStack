@@ -1,0 +1,29 @@
+SnapStack 1.0.0 for Windows 11 x64
+Capture anywhere. Combine instantly.
+
+1. Extract the entire ZIP to a folder you can write to. Keep its files together.
+2. Open SnapStack.exe. The first screen offers a local two-image demo.
+3. Press Ctrl+Shift+Space, then drag across the part of the screen you need.
+4. Switch to another window and repeat the shortcut.
+5. Return to the floating dock and press Enter. Paste with Ctrl+V.
+
+Double-click a thumbnail or choose Edit for layouts, comparisons, Gap Cut,
+solid redaction and annotations. Click Apply for each edit. Inspect the final
+preview before sharing. PNG supports transparency. JPEG uses white behind
+transparent pixels.
+
+Copy image and Save as leave the session open. Finish clears the session
+after a successful copy or save. Discard clears the session without exporting.
+Ctrl+Z undoes the last change. Escape cancels a selection or hides the dock.
+
+Double-click the tray icon to reopen SnapStack. Right-click for Settings,
+Help or Exit SnapStack. If the shortcut is busy, choose a new one in Settings.
+Starting with Windows is optional and off by default.
+
+SnapStack keeps images in memory and does not upload them. Windows or other
+applications can keep a copy after you copy or save. A hidden session is still
+in memory. Discard it to release the images.
+
+This build is unsigned. Windows may show a publisher warning. Verify the ZIP
+against the SHA-256 list from the source you trust. Do not change your security
+settings. See the accompanying LICENSE for terms.

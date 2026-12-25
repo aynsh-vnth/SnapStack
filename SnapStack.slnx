@@ -1,0 +1,4 @@
+<Solution>
+  <Folder Name="/src/"><Project Path="src/SnapStack/SnapStack.csproj" /></Folder>
+  <Folder Name="/tests/"><Project Path="tests/SnapStack.Tests/SnapStack.Tests.csproj" /></Folder>
+</Solution>

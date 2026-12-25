@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>SnapStack</title>
+  <defs><linearGradient id="tile" x2="0.78" y2="1">
+    <stop stop-color="#656AF6"/><stop offset="1" stop-color="#4431B8"/>
+  </linearGradient></defs>
+  <rect x="4" y="4" width="120" height="120" rx="29" fill="url(#tile)"/>
+  <rect x="24" y="28" width="63" height="51" rx="10" fill="none" stroke="#BFC8FF" stroke-width="8"/>
+  <rect x="41" y="47" width="67" height="54" rx="11" fill="#5145D3" stroke="white" stroke-width="8"/>
+  <path d="M58 74h33" stroke="#83F2D7" stroke-width="8" stroke-linecap="round"/>
+</svg>

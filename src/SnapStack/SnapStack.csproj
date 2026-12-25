@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>../../assets/SnapStack.ico</ApplicationIcon>
+    <Description>Capture anywhere. Combine instantly.</Description>
+    <PublishTrimmed>false</PublishTrimmed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="../../assets/logo.png" Link="logo.png" />
+    <InternalsVisibleTo Include="SnapStack.Tests" />
+  </ItemGroup>
+</Project>
