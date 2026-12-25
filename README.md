@@ -3,6 +3,14 @@
 <p align="center"><strong>Capture anywhere. Combine instantly.</strong></p>
 <p align="center">Select parts of different windows and paste one clean image.<br>Windows 11 x64 · C# and WPF · Offline · MIT</p>
 
+[![Windows build and tests](https://github.com/neechus89-boop/SnapStack/actions/workflows/windows.yml/badge.svg)](https://github.com/neechus89-boop/SnapStack/actions/workflows/windows.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-blue)
+
+**[Download Latest Release](https://github.com/neechus89-boop/SnapStack/releases/latest)**
+**[Windows download (self-contained ZIP)](https://github.com/neechus89-boop/SnapStack/releases/download/v1.0.0/SnapStack-v1.0.0-win-x64.zip)**
+
+![SnapStack demonstration](assets/SnapStack-demo.gif)
+
 **Press Ctrl+Shift+Space, drag, switch windows and repeat.** Press Enter in the floating dock to copy the combined image. Paste it wherever you need it.
 
 [Watch a 15-second demo](assets/SnapStack-demo.gif) · [Get started](#get-started) · [Build from source](#build-from-source) · [Privacy](PRIVACY.md)
