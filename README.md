@@ -1,13 +1,14 @@
 <p align="center"><img src="assets/logo.png" width="80" alt="SnapStack icon"></p>
 <h1 align="center">SnapStack</h1>
-<p align="center"><strong>Capture anywhere. Combine instantly.</strong></p>
+
+### Multiple screenshots. One clean image.
+
 <p align="center">Select parts of different windows and paste one clean image.<br>Windows 11 x64 · C# and WPF · Offline · MIT</p>
 
-[![Windows build and tests](https://github.com/neechus89-boop/SnapStack/actions/workflows/windows.yml/badge.svg)](https://github.com/neechus89-boop/SnapStack/actions/workflows/windows.yml)
+[![Windows build and tests](https://github.com/aynsh-vnth/SnapStack/actions/workflows/windows.yml/badge.svg)](https://github.com/aynsh-vnth/SnapStack/actions/workflows/windows.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-blue)
 
-**[Download Latest Release](https://github.com/neechus89-boop/SnapStack/releases/latest)**
-**[Windows download (self-contained ZIP)](https://github.com/neechus89-boop/SnapStack/releases/download/v1.0.0/SnapStack-v1.0.0-win-x64.zip)**
+[![Download for Windows 11](https://img.shields.io/badge/Download-Windows%2011%20x64-635BCE?style=for-the-badge)](https://github.com/aynsh-vnth/SnapStack/releases/download/v1.0.0/SnapStack-v1.0.0-win-x64.zip)  [Latest release and other downloads](https://github.com/aynsh-vnth/SnapStack/releases/latest)
 
 ![SnapStack demonstration](assets/SnapStack-demo.gif)
 
